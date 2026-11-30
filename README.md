@@ -10,12 +10,12 @@ Linux · Python (automation) · Kubernetes · Argo — based in Amsterdam, build
 ## Selected work
 
 <!-- selected-work:start -->
-- **[jarvis](https://github.com/MWest2020/jarvis)** — Hands-free voice bridge from an Android phone to Claude Code on your own machines (OpenSpec-driven).
-- **[bazibo](https://github.com/MWest2020/bazibo)** — Bazibo: spelen en leren, zonder reclame. Kinderspellen (web/PWA, Android, iOS).
 - **[wordsworth](https://github.com/MWest2020/wordsworth)** — Sovereign pipeline turning government documents into a searchable, privacy-safe corpus (EUPL-1.2). PoC under construction.
+- **[bazibo](https://github.com/MWest2020/bazibo)** — Bazibo: spelen en leren, zonder reclame. Kinderspellen (web/PWA, Android, iOS).
+- **[jarvis](https://github.com/MWest2020/jarvis)** — Hands-free voice bridge from an Android phone to Claude Code on your own machines (OpenSpec-driven).
 - **[homelab](https://github.com/MWest2020/homelab)**
 - **[ratatoskr](https://github.com/MWest2020/ratatoskr)**
-- **[internetnl-cli-demo](https://github.com/MWest2020/internetnl-cli-demo)** — Runnable demo + how-it-works page for internetnl-cli and the netnl batch-API facade.
+- **[nines](https://github.com/MWest2020/nines)** — Nines: a retro top-down RPG where you grow from junior to senior engineer, one terminal at a time. Browser and Android.
 <!-- selected-work:end -->
 
 Most projects are spec-first (OpenSpec) and licensed EUPL-1.2.
