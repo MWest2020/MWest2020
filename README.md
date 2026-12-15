@@ -11,10 +11,10 @@ Linux · Python (automation) · Kubernetes · Argo — based in Amsterdam, build
 
 <!-- selected-work:start -->
 - **[bazibo](https://github.com/MWest2020/bazibo)** — Bazibo: spelen en leren, zonder reclame. Kinderspellen (web/PWA, Android, iOS).
+- **[nines](https://github.com/MWest2020/nines)** — Nines: a retro top-down RPG where you grow from junior to senior engineer, one terminal at a time. Browser and Android.
 - **[wordsworth](https://github.com/MWest2020/wordsworth)** — Sovereign pipeline turning government documents into a searchable, privacy-safe corpus (EUPL-1.2). PoC under construction.
 - **[jarvis](https://github.com/MWest2020/jarvis)** — Hands-free voice bridge from an Android phone to Claude Code on your own machines (OpenSpec-driven).
 - **[homelab](https://github.com/MWest2020/homelab)**
-- **[nines](https://github.com/MWest2020/nines)** — Nines: a retro top-down RPG where you grow from junior to senior engineer, one terminal at a time. Browser and Android.
 - **[ratatoskr](https://github.com/MWest2020/ratatoskr)**
 <!-- selected-work:end -->
 
